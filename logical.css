@@ -1,0 +1,77 @@
+body{
+    background-color: bisque;
+}
+h2{
+    text-transform: uppercase;
+    text-align: center;
+    font-weight: 600;
+    text-decoration: underline;
+}
+.promise{
+    
+    
+    
+}
+.comp{
+    text-decoration: underline;
+    font-size: 30px;
+}
+.solid{
+    text-transform: capitalize;
+    text-decoration: underline;
+}
+
+.divv{
+    text-align: center;
+    
+}
+.one{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background: rgb(201, 182, 182);
+    border: 20px;
+    border-radius: 20px 20px 20px 20px;
+}
+h3{
+    text-align: center;
+}
+ul{
+    text-align: justify;
+    line-height: 20px;
+}
+.sew{
+margin-bottom: 4px;
+}
+.sea{
+    margin-top: 11px;
+}
+.kin{
+    background: rgb(33, 202, 56);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100px;
+
+}
+.fefe{
+    display: flex;
+    align-items: center
+}
+.wuro{
+    width: 50px;
+    height: 50px;
+    border-radius: 100%;
+    object-fit: cover;
+}
+.ere{
+    display: flex;
+    text-align: center;
+}
+.past{
+   text-decoration: none;
+   color: rgb(255, 249, 196);
+   margin: 15px;
+   margin-left: 20px;
+   
+}
