@@ -10,7 +10,7 @@ let firstName = (`the temperature is ${fahrenheit}°F`)
 alert (firstName)
 
 
-let initialBal = Number(6000000)
+let initialBal = Number(60000)
 
 let deposit = Number(prompt('HOU MUCH DID YOU DEPOSIT'))
 calc = initialBal + deposit
